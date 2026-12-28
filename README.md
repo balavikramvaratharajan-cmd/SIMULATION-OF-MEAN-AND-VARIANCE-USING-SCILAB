@@ -24,8 +24,13 @@ mean and variance of the computed function values.
  Verify the generated results
 # CALCULATION 
 
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/e35c8ecd-994f-4f97-a2b0-d4b83d2cadcc" />
 
-# TABULATION 
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/9e91fa57-9d5c-476d-a7ff-92de7b6dfaa4" />
+## MODEL GRAPH
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/50ebadc2-f781-4a78-bed5-a5d376d793be" />
 
 
 # RESULT 
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/78707269-c09a-4947-8bd6-11a2e682401d" />
